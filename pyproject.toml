@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "university-rag-gate"
+version = "0.1.0"
+description = "Version-aware evidence gating for trustworthy university RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scikit-learn>=1.3",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+study-materials = ["python-pptx>=1.0", "matplotlib>=3.8"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+unirag = "unirag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

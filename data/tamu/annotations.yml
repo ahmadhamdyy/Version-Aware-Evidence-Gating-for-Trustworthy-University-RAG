@@ -1,0 +1,63 @@
+# Calendar entries were individually checked against the Registrar's two iCalendar exports.
+# Columns: topic, event description, search paraphrase, archived event/answer, target event/answer.
+calendar:
+  - [graduation_application_open, December graduation application opening, graduation application opens, 342537, '2025-08-11', 372137, '2026-08-10']
+  - [curriculum_open, August undergraduate curriculum change opening, curriculum change begins, 342538, '2025-08-13', 372138, '2026-08-12']
+  - [open_registration, open registration deadline, open registration ends, 342539, '2025-08-22T17:00', 372139, '2026-08-21T17:00']
+  - [first_day, first day of classes, classes begin, 342540, '2025-08-25', 372140, '2026-08-24']
+  - [add_drop, course add/drop deadline, last day to add or drop courses, 342541, '2025-08-29', 372141, '2026-08-28']
+  - [labor_day, Labor Day class holiday, Labor Day closure, 343290, '2025-09-01', 372143, '2026-09-07']
+  - [census, official census date, enrollment census day, 342543, '2025-09-10', 372144, '2026-09-09']
+  - [curriculum_deadline, undergraduate curriculum change deadline, deadline to request a curriculum change, 342544, '2025-09-22', 372145, '2026-09-21']
+  - [graduation_no_fee, graduation application deadline without a late fee, no late fee graduation application, 342545, '2025-09-26', 372146, '2026-09-25']
+  - [degree_plan, undergraduate degree plan approval deadline, degree plan needs approval, 342546, '2025-09-30', 372147, '2026-09-30']
+  - [midterm_grades, mid-semester grade submission deadline, midterm grades due, 342548, '2025-10-13T12:00', 372149, '2026-10-12T12:00']
+  - [online_graduation, last day to apply for graduation in Howdy, online graduation application cutoff, 342549, '2025-11-05', 372150, '2026-11-04']
+  - [degree_verification, degree requirement verification deadline, deadline for degree requirement verification, 342551, '2025-11-19T17:00', 372154, '2026-11-16T17:00']
+  - [q_drop_deadline, Q-drop deadline, last day to Q-drop, 342552, '2025-11-19T17:00', 372155, '2026-11-16T17:00']
+  - [withdrawal_deadline, university withdrawal deadline, last day to withdraw from the university, 342553, '2025-11-19T17:00', 372156, '2026-11-16T17:00']
+  - [kine_grade_type, KINE 198/199 grade type change deadline, last day to change the KINE 198/199 grade type, 342554, '2025-11-19T17:00', 372157, '2026-11-16T17:00']
+  - [november_reading, November reading day without classes, November reading day, 342558, '2025-11-26', 372158, '2026-11-25']
+  - [last_day, last day of classes, fall classes end, 342561, '2025-12-08', 372162, '2026-12-03']
+  - [tuition_rebate, tuition rebate application deadline for undergraduate degree candidates, undergraduate tuition rebate application cutoff, 342568, '2025-12-17T17:00', 372168, '2026-12-11T17:00']
+  - [final_grades, final grades submission deadline for all students, final grades due for all students, 342534, '2025-12-22T12:00', 372171, '2026-12-14T12:00']
+rules:
+  - file: rule01
+    section: '1.7'
+    topic: undergraduate_full_time
+    title: undergraduate full-time enrollment threshold
+    alias: full-time undergraduate enrollment
+    proof: 'at least 12 semester hours'
+    text: 'The undergraduate full-time enrollment threshold is 12 semester hours for a fall or spring semester or across the summer sessions. An exception can apply in the final semester.'
+    gold_value: ['12.0']
+  - file: rule01
+    section: '1.18.4'
+    topic: undergraduate_q_drop_limit
+    title: normal undergraduate Q-drop limit
+    alias: normal Q-drop allowance
+    proof: 'Undergraduate students will normally be permitted four Q-drops'
+    text: 'The normal undergraduate Q-drop limit at Texas A&M is 4 Q-drops. One-hour courses are excluded from this university limit, and a separate state limit applies.'
+    gold_value: ['4.0']
+  - file: rule12
+    section: '12.1.1'
+    topic: undergraduate_semester_gpa
+    title: undergraduate semester GPA deficiency threshold
+    alias: semester GPA scholastic deficiency
+    proof: 'semester grade point average is less than 2.00'
+    text: 'For an undergraduate, a semester grade point average below 2.00 GPA meets the semester GPA deficiency threshold.'
+    gold_value: ['2.0']
+  - file: rule12
+    section: '12.1.2'
+    topic: undergraduate_cumulative_gpa
+    title: undergraduate cumulative GPA deficiency threshold
+    alias: cumulative GPA scholastic deficiency
+    proof: 'cumulative grade point average is less than 2.00'
+    text: 'For an undergraduate, a cumulative grade point average below 2.00 GPA meets the cumulative GPA deficiency threshold.'
+    gold_value: ['2.0']
+  - file: rule17
+    section: '17.3'
+    topic: withdrawal_transcript_grade
+    title: transcript grade for withdrawal after census
+    alias: withdrawal after census transcript grade
+    proof: 'assign a grade of W to all in progress courses'
+    text: 'For university withdrawal after census, the transcript grade for in-progress courses that are still unfinished is W. Courses already completed or graded are excluded.'

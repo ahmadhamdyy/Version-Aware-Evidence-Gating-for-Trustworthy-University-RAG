@@ -1,0 +1,16 @@
+seed: 42
+top_k: 5
+confidence_threshold: 0.58
+systems:
+  - bm25_standard
+  - dense_standard
+  - hybrid_standard
+  - hybrid_confidence
+  - hybrid_gate
+ablations:
+  - gate_no_sufficiency
+  - gate_no_version
+  - gate_no_authority
+  - gate_no_conflict
+bootstrap_samples: 2000
+

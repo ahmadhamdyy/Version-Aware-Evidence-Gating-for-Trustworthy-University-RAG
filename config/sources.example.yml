@@ -1,0 +1,35 @@
+# Review all dates, versions, authority ranks, and terms before collection.
+chunk_words: 220
+chunk_overlap: 40
+sources:
+  - id: tamu-catalog-2026
+    title: Texas A&M University Catalog, 2026–2027
+    url: https://catalog.tamu.edu/
+    issuing_office: Office of the Registrar
+    authority_rank: 1
+    published_date: "2026-06-01"
+    effective_from: "2026-08-01"
+    academic_term: Fall 2026
+    version: "2026-2027"
+    topic: catalog
+  - id: tamu-calendar-fall-2026
+    title: University Academic Calendar
+    url: https://catalog.tamu.edu/undergraduate/academic-calendar/
+    issuing_office: Office of the Registrar
+    authority_rank: 1
+    published_date: "2026-06-01"
+    effective_from: "2026-08-01"
+    academic_term: Fall 2026
+    version: "2026-2027"
+    topic: academic_calendar
+  - id: tamu-student-rules-2026
+    title: Texas A&M University Student Rules
+    url: https://student-rules.tamu.edu/
+    issuing_office: Student Rules and Regulations
+    authority_rank: 1
+    published_date: "2026-06-01"
+    effective_from: "2026-08-01"
+    academic_term: Fall 2026
+    version: "2026"
+    topic: student_rules
+

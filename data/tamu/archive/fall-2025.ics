@@ -1,0 +1,1359 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TAMU//NONSGML v1.0//EN
+X-WR-CALNAME:TAMU Events
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250811
+DTEND;VALUE=DATE:20250812
+SUMMARY:Graduation Application Open for December 2025 Degree Candidates
+UID:20250811T050000Z-342537@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342537-graduation-applicati
+ on-open-for-december-2025-degree-
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342537
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Graduation Application opens for all students 
+ planning to graduate in <strong>December 2025</strong>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:Undergraduate Change of Curriculum
+UID:20250813T050000Z-342538@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342538-undergraduate-change
+ -of-curriculum
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342538
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Undergraduate change of curriculum period begi
+ ns. See <a href="https://student-rules.tamu.edu/rule05/">Student Rule 5.1
+ </a>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250822T220000Z
+DTEND:20250822T230000Z
+SUMMARY:5 p.m.\, Last Day of Open Registration for Fall 2025 Classes
+UID:20250822T220000Z-342539@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342539-5-pm-last-day-of-ope
+ n-registration-for-fall-2025-clas
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342539
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  5 p.m.\, Fall semester open registration ends.
+  Late registration and course add/drop periods beings. Refer to <a href="
+ https://sbs.tamu.edu/billing-payments/due-dates/index.html" target="_blan
+ k" rel="noopener">Student Business Services</a> for tuition and fee due d
+ ates.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250825
+DTEND;VALUE=DATE:20250826
+SUMMARY:First Day of Classes
+UID:20250825T050000Z-342540@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342540-first-day-of-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342540
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  First day of fall semester classes. Refer to S
+ tudent Business Services for the <a href="https://sbs.tamu.edu/billing-pa
+ yments/due-dates/index.html" target="_blank" rel="noopener">Refund Policy
+  for Withdrawals and Dropped Courses</a>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:Last Day to Add/Drop Courses
+UID:20250829T050000Z-342541@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342541-last-day-to-adddrop-
+ courses
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342541
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Last day for adding/dropping courses for the f
+ all semester.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Faculty and Staff Holiday
+UID:20250901T050000Z-342542@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342542-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342542
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Labor Day. Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Labor Day - No classes
+UID:20250901T050000Z-343290@calendar.tamu.edu
+DTSTAMP:20241220T100316Z
+URL:https://calendar.tamu.edu/registrar/event/343290-labor-day-no-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:343290
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Labor Day. No classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:Fall Official Census Date
+UID:20250910T050000Z-342543@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342543-fall-official-census
+ -date
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342543
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall official census date.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250922
+DTEND;VALUE=DATE:20250923
+SUMMARY:Undergraduate Change of Curriculum Deadline
+UID:20250922T050000Z-342544@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342544-undergraduate-change
+ -of-curriculum-deadline
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342544
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Undergraduate deadline to submit a request for
+  change of curriculum.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250926
+DTEND;VALUE=DATE:20250927
+SUMMARY:Fall 2025 Graduation Application Deadline - No Late Fee
+UID:20250926T050000Z-342545@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342545-fall-2025-graduation
+ -application-deadline-no-late-fee
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342545
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Last day to apply for all degrees to be awarde
+ d in December without a late fee.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:Undergraduate Degree Plan Approval Deadline
+UID:20250930T050000Z-342546@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342546-undergraduate-degree
+ -plan-approval-deadline
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342546
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Undergraduate degree plan approval deadline. <
+ a href="https://student-rules.tamu.edu/rule01/" data-cke-saved-href="http
+ s://student-rules.tamu.edu/rule01/">See Student Rule 1.9</a>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251013
+DTEND;VALUE=DATE:20251014
+SUMMARY:Fall Break - No classes
+UID:20251013T050000Z-342547@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342547-fall-break-no-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342547
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall break\, no classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251013T170000Z
+DTEND:20251013T180000Z
+SUMMARY:12 p.m.\, Fall 2025 Mid-Semester Grades Due
+UID:20251013T170000Z-342548@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342548-12-pm-fall-2025-mid-
+ semester-grades-due
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342548
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  12 p.m. (noon)\, Mid-semester grades due.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251014
+DTEND;VALUE=DATE:20251015
+SUMMARY:Fall Break - No classes
+UID:20251014T050000Z-342547@calendar.tamu.edu
+DTSTAMP:20241216T145018Z
+URL:https://calendar.tamu.edu/registrar/event/342547-fall-break-no-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342547
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall break\, no classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:Last Day to Apply for Graduation in Howdy
+UID:20251105T060000Z-342549@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342549-last-day-to-apply-fo
+ r-graduation-in-howdy
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342549
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Last day to apply online for fall 2025 graduat
+ ion.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:Preregistration for Spring 2026
+UID:20251106T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251107
+DTEND;VALUE=DATE:20251108
+SUMMARY:Preregistration for Spring 2026
+UID:20251107T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:Preregistration for Spring 2026
+UID:20251108T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Preregistration for Spring 2026
+UID:20251109T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251110
+DTEND;VALUE=DATE:20251111
+SUMMARY:Preregistration for Spring 2026
+UID:20251110T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:Preregistration for Spring 2026
+UID:20251111T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:Veteran's Day observed - Bush School Washington\, D.C. site
+UID:20251111T060000Z-342581@calendar.tamu.edu
+DTSTAMP:20241216T161823Z
+URL:https://calendar.tamu.edu/registrar/event/342581-veterans-day-observe
+ d-bush-school-washington-dc
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342581
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Veterans Day. No classes held at the Bush Scho
+ ol Washington\, D.C. site.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251112
+DTEND;VALUE=DATE:20251113
+SUMMARY:Preregistration for Spring 2026
+UID:20251112T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251113
+DTEND;VALUE=DATE:20251114
+SUMMARY:Preregistration for Spring 2026
+UID:20251113T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251114
+DTEND;VALUE=DATE:20251115
+SUMMARY:Preregistration for Spring 2026
+UID:20251114T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:Preregistration for Spring 2026
+UID:20251115T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:Preregistration for Spring 2026
+UID:20251116T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY:Preregistration for Spring 2026
+UID:20251117T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251118
+DTEND;VALUE=DATE:20251119
+SUMMARY:Bonfire 1999 Remembrance Day
+UID:20251118T060000Z-342555@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342555-bonfire-1999-remembr
+ ance-day
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342555
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Bonfire 1999 Remembrance Day.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251118
+DTEND;VALUE=DATE:20251119
+SUMMARY:Preregistration for Spring 2026
+UID:20251118T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251119
+DTEND;VALUE=DATE:20251120
+SUMMARY:Preregistration for Spring 2026
+UID:20251119T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T230000Z
+DTEND:20251120T000000Z
+SUMMARY:5 p.m.\, Degree Requirement Verification Deadline
+UID:20251119T230000Z-342551@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342551-5-pm-degree-requirem
+ ent-verification-deadline
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342551
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  5 p.m.\, Fall 2025 Degree Candidates: <a href=
+ "https://aggie.tamu.edu/graduation/degree-requirement-verification" targe
+ t="_blank" rel="noopener" data-cke-saved-href="https://aggie.tamu.edu/gra
+ duation/degree-requirement-verification">Degree Requirement Verification 
+ (DRV)</a> deadline per <a href="https://student-rules.tamu.edu/rule14/#:~
+ :text=14.2%20To%20be%20a%20candidate\,at%20another%20college%20or%20unive
+ rsity" target="_blank" rel="noopener">Student Rule 14.2</a>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T230000Z
+DTEND:20251120T000000Z
+SUMMARY:5 p.m.\, Fall 2025 Q-Drop Deadline
+UID:20251119T230000Z-342552@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342552-5-pm-fall-2025-q-dro
+ p-deadline
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342552
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  5 p.m.\, Last day for all students to drop cou
+ rses with no academic penalty (Q-drop).\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T230000Z
+DTEND:20251120T000000Z
+SUMMARY:5 p.m.\, Fall 2025 Withdrawal Deadline
+UID:20251119T230000Z-342553@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342553-5-pm-fall-2025-withd
+ rawal-deadline
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342553
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  5 p.m.\, Last day to officially withdraw from 
+ the University.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T230000Z
+DTEND:20251120T000000Z
+SUMMARY:5 p.m.\, Last Day to Change KINE 198/199 Grade Type for Fall 2025
+UID:20251119T230000Z-342554@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342554-5-pm-last-day-to-cha
+ nge-kine-198199-grade-type-for-fa
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342554
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  5 p.m.\, Last day to change KINE 198/199 Grade
+  Type for fall 2025.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251120
+DTEND;VALUE=DATE:20251121
+SUMMARY:Preregistration for Spring 2026
+UID:20251120T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251121
+DTEND;VALUE=DATE:20251122
+SUMMARY:Preregistration for Spring 2026
+UID:20251121T060000Z-342550@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342550-preregistration-for-
+ spring-2026
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342550
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:Preregistration for 2026 spring semester.<br />\n<ul>
+ \n  <li>\n    <a href="https://aggie.tamu.edu/registration-and-records/cl
+ asses/registration-information/undergraduate-registration-schedules" targ
+ et="_blank" rel="noopener">Undergraduate Students Registration Schedule</
+ a>\n  </li>\n  <li>\n    <a href="https://aggie.tamu.edu/registration-and
+ -records/classes/registration-information/graduate-and-professional-stude
+ nt-registration-schedules" target="_blank" rel="noopener">Graduate and Pr
+ ofessional Students Registration Schedule</a>\n  </li>\n</ul>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251126
+DTEND;VALUE=DATE:20251127
+SUMMARY:Reading day - No Classes
+UID:20251126T060000Z-342558@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342558-reading-day-no-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342558
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Reading day\, no classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:Thanksgiving Holiday - No classes
+UID:20251127T060000Z-342559@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342559-thanksgiving-holiday
+ -no-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251223T163051Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342559
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Thanksgiving Holiday. Faculty and Staff holida
+ y. No classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251128
+DTEND;VALUE=DATE:20251129
+SUMMARY:Thanksgiving Holiday - No classes
+UID:20251128T060000Z-342559@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342559-thanksgiving-holiday
+ -no-classes
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251223T163051Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342559
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Thanksgiving Holiday. Faculty and Staff holida
+ y. No classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251208
+DTEND;VALUE=DATE:20251209
+SUMMARY:Fall 2025 Graduation Deadline - Last Day to Apply
+UID:20251208T060000Z-342560@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342560-fall-2025-graduation
+ -deadline-last-day-to-apply
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342560
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Last day to apply for all degrees to be awarde
+ d in <strong>December</strong>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251208
+DTEND;VALUE=DATE:20251209
+SUMMARY:Last Day of Classes - Fall 2025
+UID:20251208T060000Z-342561@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342561-last-day-of-classes-
+ fall-2025
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342561
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Last day of fall semester classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251208
+DTEND;VALUE=DATE:20251209
+SUMMARY:No Regular Course Examinations (Except for Laboratory & 1-Hour Co
+ urses)
+UID:20251208T060000Z-342557@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342557-no-regular-course-ex
+ aminations-except-for-laboratory-
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20260325T202431Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342557
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fifteenth week through the last day of classes
+ : Pursuant to <a href="http://student-rules.tamu.edu/rule08" target="_bla
+ nk" rel="noopener">Student Rule 8.3</a>\, no regular course examinations 
+ (except for laboratory and one-hour courses) shall be given for the remai
+ ning class days this semester.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251209
+DTEND;VALUE=DATE:20251210
+SUMMARY:Fall Redefined Day for Bush School Washington\, D.C. site
+UID:20251209T060000Z-342582@calendar.tamu.edu
+DTSTAMP:20241216T162603Z
+URL:https://calendar.tamu.edu/registrar/event/342582-fall-redefined-day-f
+ or-bush-school-washington-dc-site
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342582
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Redefined day for students at the Bush School 
+ Washington\, DC site.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251209
+DTEND;VALUE=DATE:20251210
+SUMMARY:Reading Days - No classes
+UID:20251209T060000Z-342563@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342563-reading-days-no-clas
+ ses
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342563
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Reading days\, no classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:Reading Day for Bush School Washington\, D.C. site
+UID:20251210T060000Z-342583@calendar.tamu.edu
+DTSTAMP:20241216T162826Z
+URL:https://calendar.tamu.edu/registrar/event/342583-reading-day-for-bush
+ -school-washington-dc-site
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342583
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Reading day. No classes held at the Bush Schoo
+ l Washington\, D.C. site.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:Reading Days - No classes
+UID:20251210T060000Z-342563@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342563-reading-days-no-clas
+ ses
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164540Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342563
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Reading days\, no classes.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:Final Examinations - Fall 2025
+UID:20251211T060000Z-342564@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342564-final-examinations-f
+ all-2025
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T212402Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342564
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall semester <a href="https://aggie.tamu.edu/
+ registration-and-records/classes/final-examination-schedules" target="_bl
+ ank" rel="noopener">final examinations</a> for all students.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251213
+SUMMARY:Final Examinations - Fall 2025
+UID:20251212T060000Z-342565@calendar.tamu.edu
+DTSTAMP:20241216T145019Z
+URL:https://calendar.tamu.edu/registrar/event/342565-final-examinations-f
+ all-2025
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20250414T213818Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342565
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall semester <a href="https://aggie.tamu.edu/
+ registration-and-records/classes/final-examination-schedules" target="_bl
+ ank" rel="noopener">final examinations</a> for all students.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251215
+DTEND;VALUE=DATE:20251216
+SUMMARY:Final Examinations - Fall 2025
+UID:20251215T060000Z-342566@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342566-final-examinations-f
+ all-2025
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20250414T213825Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342566
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall semester <a href="https://aggie.tamu.edu/
+ registration-and-records/classes/final-examination-schedules" target="_bl
+ ank" rel="noopener">final examinations</a> for all students.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251216
+DTEND;VALUE=DATE:20251217
+SUMMARY:Final Examinations - Fall 2025
+UID:20251216T060000Z-342567@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342567-final-examinations-f
+ all-2025
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20250414T213831Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342567
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Fall semester <a href="https://aggie.tamu.edu/
+ registration-and-records/classes/final-examination-schedules" target="_bl
+ ank" rel="noopener">final examinations</a> for all students.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+LOCATION:Reed Arena
+GEO:30.605854;-96.346216
+SUMMARY:Commencement and Commissioning*
+DESCRIPTION:Please visit our websites for ceremony schedules\, participat
+ ing rules and guidelines\, parking\, FAQ's\, and more.Information for gra
+ duating students may be found at https://aggie.tamu.edu/graduation (https
+ ://aggie.tamu.edu/graduation)Participating faculty and guest information 
+ may be at https://registrar.tamu.edu/graduation (https://registrar.tamu.e
+ du/graduation)
+X-ALT-DESC;FMTTYPE=text/html:<p>  Please visit our websites for ceremony 
+ schedules\, participating rules and guidelines\, parking\, FAQ's\, and mo
+ re.</p><ul><li>Information for <strong>graduating students</strong> may b
+ e found at <a href="https://aggie.tamu.edu/graduation" target="_blank" re
+ l="noopener">https://aggie.tamu.edu/graduation</a></li><li>Participating 
+ <strong>faculty and guest</strong> information may be at <a href="https:/
+ /registrar.tamu.edu/graduation" target="_blank" rel="noopener">https://re
+ gistrar.tamu.edu/graduation</a></li></ul>
+UID:20251217T060000Z-342570@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342570-commencement-and-com
+ missioning
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251218T165822Z
+ATTACH:https://calendar.tamu.edu/live/image/gid/8/width/960/height/540/cr
+ op/1/src_region/0,0,1920,1080/16666_academic-affairs-default.rev.17636723
+ 84.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342570
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-IMAGE:https://calendar.tamu.edu/live/image/gid/8/width/960/he
+ ight/540/crop/1/src_region/0\,0\,1920\,1080/16666_academic-affairs-defaul
+ t.rev.1763672384.jpg
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-CONTACT-INFO:<p>\n  <a href="mailto:graduation@tamu.edu">grad
+ uation@tamu.edu</a>\n</p>
+X-LIVEWHALE-SUMMARY:<p>\n  <strong>Commencement and Commissioning</strong
+ > for all degrees in College Station - additional details will be posted 
+ on the <a href="https://registrar.tamu.edu/graduation/ceremony-informatio
+ n/schedule" target="_blank" rel="noopener">Graduation Schedule</a> page o
+ f the Office of the Registrar website as they become available.<br />\n  
+ <br />\n  Dates are tentative and subject to change.<br />\n  *Indication
+  of change to calendar.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251217T230000Z
+DTEND:20251218T000000Z
+SUMMARY:5 p.m.\, Tuition Rebate Application Deadline for December 2025 Un
+ dergraduate Degree Candidates
+UID:20251217T230000Z-342568@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342568-5-pm-tuition-rebate-
+ application-deadline-for-december
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342568
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  5 p.m.\, Last day for December undergraduate d
+ egree candidates to apply for <a href="https://aggie.tamu.edu/graduation/
+ tuition-rebate" target="_blank" rel="noopener">Tuition Rebate</a> in Howd
+ y.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251218T000000Z
+DTEND:20251218T010000Z
+SUMMARY:6 p.m.\, Grades Due for December 2025 Degree Candidates
+UID:20251218T000000Z-342569@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342569-6-pm-grades-due-for-
+ december-2025-degree-candidates
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342569
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  6 p.m.\, Grades due for all degree candidates 
+ to the Office of the Registrar. <em>Grades will be available for viewing 
+ in Howdy after 10 p.m.</em>\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+LOCATION:Reed Arena
+GEO:30.605854;-96.346216
+SUMMARY:Commencement and Commissioning*
+DESCRIPTION:Please visit our websites for ceremony schedules\, participat
+ ing rules and guidelines\, parking\, FAQ's\, and more.Information for gra
+ duating students may be found at https://aggie.tamu.edu/graduation (https
+ ://aggie.tamu.edu/graduation)Participating faculty and guest information 
+ may be at https://registrar.tamu.edu/graduation (https://registrar.tamu.e
+ du/graduation)
+X-ALT-DESC;FMTTYPE=text/html:<p>  Please visit our websites for ceremony 
+ schedules\, participating rules and guidelines\, parking\, FAQ's\, and mo
+ re.</p><ul><li>Information for <strong>graduating students</strong> may b
+ e found at <a href="https://aggie.tamu.edu/graduation" target="_blank" re
+ l="noopener">https://aggie.tamu.edu/graduation</a></li><li>Participating 
+ <strong>faculty and guest</strong> information may be at <a href="https:/
+ /registrar.tamu.edu/graduation" target="_blank" rel="noopener">https://re
+ gistrar.tamu.edu/graduation</a></li></ul>
+UID:20251218T060000Z-342570@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342570-commencement-and-com
+ missioning
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251218T165822Z
+ATTACH:https://calendar.tamu.edu/live/image/gid/8/width/960/height/540/cr
+ op/1/src_region/0,0,1920,1080/16666_academic-affairs-default.rev.17636723
+ 84.jpg
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342570
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-IMAGE:https://calendar.tamu.edu/live/image/gid/8/width/960/he
+ ight/540/crop/1/src_region/0\,0\,1920\,1080/16666_academic-affairs-defaul
+ t.rev.1763672384.jpg
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-CONTACT-INFO:<p>\n  <a href="mailto:graduation@tamu.edu">grad
+ uation@tamu.edu</a>\n</p>
+X-LIVEWHALE-SUMMARY:<p>\n  <strong>Commencement and Commissioning</strong
+ > for all degrees in College Station - additional details will be posted 
+ on the <a href="https://registrar.tamu.edu/graduation/ceremony-informatio
+ n/schedule" target="_blank" rel="noopener">Graduation Schedule</a> page o
+ f the Office of the Registrar website as they become available.<br />\n  
+ <br />\n  Dates are tentative and subject to change.<br />\n  *Indication
+  of change to calendar.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:Commencement and Commissioning - Galveston
+UID:20251219T060000Z-342571@calendar.tamu.edu
+DTSTAMP:20241216T145020Z
+URL:https://calendar.tamu.edu/registrar/event/342571-commencement-and-com
+ missioning-galveston
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342571
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  <a href="https://registrar.tamu.edu/graduation
+ /branch-campuses-and-individual-college-ceremonies/texas-a-m-university-a
+ t-galveston">Commencement and Commissioning</a> - All Degrees in Galvesto
+ n.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251222T180000Z
+DTEND:20251222T190000Z
+SUMMARY:12 p.m.\, Final Grades Due - Fall 2025
+UID:20251222T180000Z-342534@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342534-12-pm-final-grades-d
+ ue-fall-2025
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342534
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-SUMMARY:<p>\n  12 p.m. (noon)\, Final grades for all students
+  due to the Office of the Registrar. <em>Grades will be available for vie
+ wing in Howdy after 5 p.m.</em>\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251223
+DTEND;VALUE=DATE:20251224
+SUMMARY:Undergraduate Change of Curriculum
+UID:20251223T060000Z-342535@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342535-undergraduate-change
+ -of-curriculum
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342535
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Undergraduate change of curriculum period begi
+ ns. See <a href="https://student-rules.tamu.edu/rule05/">Student Rule 5.1
+ </a>.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:Faculty and Staff Holiday
+UID:20251224T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251225
+DTEND;VALUE=DATE:20251226
+SUMMARY:Faculty and Staff Holiday
+UID:20251225T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251226
+DTEND;VALUE=DATE:20251227
+SUMMARY:Faculty and Staff Holiday
+UID:20251226T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251227
+DTEND;VALUE=DATE:20251228
+SUMMARY:Faculty and Staff Holiday
+UID:20251227T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251228
+DTEND;VALUE=DATE:20251229
+SUMMARY:Faculty and Staff Holiday
+UID:20251228T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251229
+DTEND;VALUE=DATE:20251230
+SUMMARY:Faculty and Staff Holiday
+UID:20251229T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251230
+DTEND;VALUE=DATE:20251231
+SUMMARY:Faculty and Staff Holiday
+UID:20251230T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:Faculty and Staff Holiday
+UID:20251231T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Faculty and Staff Holiday
+UID:20260101T060000Z-342536@calendar.tamu.edu
+DTSTAMP:20241216T144205Z
+URL:https://calendar.tamu.edu/registrar/event/342536-faculty-and-staff-ho
+ liday
+CATEGORIES:Academic Calendar
+LAST-MODIFIED:20251217T164605Z
+X-LIVEWHALE-TYPE:events
+X-LIVEWHALE-ID:342536
+X-LIVEWHALE-TIMEZONE:America/Chicago
+X-LIVEWHALE-ALL-DAY:1
+X-LIVEWHALE-SUMMARY:<p>\n  Faculty and Staff Holiday.\n</p>
+X-LIVEWHALE-TAGS:Fall 2025
+END:VEVENT
+END:VCALENDAR

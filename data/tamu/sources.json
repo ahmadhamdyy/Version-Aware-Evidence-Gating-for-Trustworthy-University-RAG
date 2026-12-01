@@ -1,0 +1,12 @@
+{
+  "institution": "Texas A&M University, College Station",
+  "snapshot_date": "2026-11-30",
+  "sources": {
+    "fall-2025.ics": "https://calendar.tamu.edu/live/ical/events/group/Office%20of%20the%20Registrar/tag/fall%202025/start_date/-2%20years/end_date/%2B2%20years",
+    "fall-2026.ics": "https://calendar.tamu.edu/live/ical/events/group/Office%20of%20the%20Registrar/tag/fall%202026/start_date/-2%20years/end_date/%2B2%20years",
+    "catalog.html": "https://catalog.tamu.edu/undergraduate/academic-calendar/",
+    "rule01.html": "https://student-rules.tamu.edu/rule01/",
+    "rule12.html": "https://student-rules.tamu.edu/rule12/",
+    "rule17.html": "https://student-rules.tamu.edu/rule17/"
+  }
+}
