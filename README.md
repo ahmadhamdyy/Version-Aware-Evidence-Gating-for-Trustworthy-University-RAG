@@ -38,16 +38,6 @@ PYTHONPATH=src .study-venv/bin/python -m unirag.cli demo \
 
 `--as-of` checks the date for which evidence must apply. This can differ from the academic event date. The JSON includes the extracted text, source URL and locator, and the gate decision. For a published university deadline, consult the linked source for updates.
 
-## Build the paper and presentation
-
-Install [Tectonic](https://tectonic-typesetting.github.io/en-US/) or a TeX distribution with `pdflatex`, then run:
-
-```bash
-UNIRAG_PYTHON=.study-venv/bin/python sh scripts/build_paper.sh
-```
-
-The script generates the tables and vector plots in `paper/generated/` from the archived evaluation and compiles the PDF. The first Tectonic build may fetch its TeX bundle. The reference PDF was compiled with Tectonic 0.16.9. To regenerate the separate PowerPoint after building the paper, install `python-pptx` and run `python scripts/build_slides.py` with that environment's Python.
-
 ## Tests, fixtures, and ingestion
 
 ```bash
