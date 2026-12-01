@@ -2,7 +2,7 @@
 
 This project studies when a retrieval-augmented system should answer or abstain on university-policy questions. Its offline experiment includes **240 cases across 25 topics** checked against current and archived Texas A&M University Registrar calendars and selected Student Rules. The nine configurations compare BM25, dense LSA, hybrid retrieval, confidence-only abstention, and a full evidence gate with four ablations.
 
-[Research paper (PDF)](deliverables/Final_Research_Paper.pdf) · [LaTeX source](paper/Study.tex) · [Class presentation](deliverables/Research_Presentation.pptx) · [Official study methods and sources](docs/OFFICIAL_STUDY.md) · [Archived metrics](results/tamu/metrics.json)
+[Official study methods and sources](docs/OFFICIAL_STUDY.md) · [Archived metrics](results/tamu/metrics.json)
 
 ## Reproduce the official study
 
